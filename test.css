@@ -1,0 +1,137 @@
+/* 全体 */
+
+body {
+
+    background-color: #dcdcdc;
+
+    text-align: center;
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+
+}
+
+
+
+/* 世界一甘いお店 */
+
+header {
+
+    background-color: #fcff5a;
+
+    text-align: center;
+
+    margin: 0 auto;
+
+    max-width: 700px;
+
+    padding: 1px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+/* 頭から下 */
+
+.container {
+
+    display: flex;
+
+    gap: 2px;
+
+    justify-content: center;
+
+    width: 100%;
+
+    max-width: 700px;
+
+    margin: 0 auto;
+
+}
+
+
+
+/* サイドバー */
+
+.sidebar {
+
+    background-color: #80ffd4;
+
+    padding: 5px;
+
+    width: 200px;
+
+    text-align: left;
+
+    box-sizing: border-box;
+
+}
+
+
+
+.main-content {
+
+    background-color: #ffeecc;
+
+    padding: 13px;
+
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    max-width: 500px;
+
+}
+
+
+
+table {
+
+    background-color: #ffeecc;
+
+    text-align: left;
+
+    border-collapse: collapse;
+
+}
+
+
+
+/* 送信ボタン */
+
+.submit-btn {
+
+    text-align: right;
+
+    width: 90%;
+
+    max-width: 700px;
+
+    margin-top: 10px;
+
+}
+
+
+
+footer {
+
+    background-color: #d3d3d3;
+
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    padding: 10px;
+
+    box-sizing: border-box;
+
+}
